@@ -10,7 +10,7 @@ reporting view is used to consume the data from the LRS. The view can be
 embedded in Sakai as an LTI tool. 
 
 
-# OpenLRS 
+# [OpenLRS](http://apereo-learning-analytics-initiative.github.io/OpenLRS/)
 
 To set up OpenLRS (Open Learning Record Store) on your local machine, 
 follow the steps below: 
