@@ -35,15 +35,18 @@ Note that is creates an in-memory store, so all the data disappears when you sto
 1. Check out the code from github 
 `git clone https://github.com/Apereo-Learning-Analytics-Initiative/SakaiXAPI-Provider.git`
 
-2. Build and deploy to your local sakai installation 
+2. Build and deploy to your local sakai installation (See the the [Sakai Install Guide](https://confluence.sakaiproject.org/pages/viewpage.action?pageId=93028745) for more info)
+
 `mvn clean install sakai:deploy`
 
 3. Set up the following sakai.properties 
 ```
 lrs.enabled=true 
 lrs.tincanapi.basicAuthUserPass=openlrs:openlrs 
-lrs.tincanapi.url=http://localhost:8091/xAPI/statements 
+lrs.tincanapi.url=http://localhost:8091/v1/xAPI/statements 
 ```
+
+(Check the OpenLRS site, this v1 in the URL may change, also it will need to match the port you specified above)
 
 # OpenDashboard 
 
